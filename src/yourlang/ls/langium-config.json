@@ -1,0 +1,14 @@
+{
+  "projectName": "Yourlang",
+  "languages": [
+    {
+      "id": "yourlang",
+      "grammar": "yourlang.langium",
+      "fileExtensions": ["yourlang"],
+      "textMate": {
+        "out": "../monaco/yourlang-tm-grammar.json"
+      }
+    }
+  ],
+  "out": "generated"
+}
